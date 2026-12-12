@@ -1,0 +1,3 @@
+# Local mode needs only the Python 3.10+ standard library.
+# Archil mode (optional):
+archil>=0.27
